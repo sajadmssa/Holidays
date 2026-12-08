@@ -39,3 +39,6 @@ EmployeeDocuments/
 
 # Application data (logs, runtime state)
 data/
+
+# Rendered promo video output (large binary, not versioned)
+promo/*.mp4
