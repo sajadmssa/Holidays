@@ -1,0 +1,16 @@
+{
+  "_note": "هوية ترندينيوم — قيم مؤقتة (ألوان النظام). استبدلها بألوان الهوية الرسمية وضع الشعار في promo/logo.png عند استلامه.",
+  "brandName": "ترندينيوم",
+  "productName": "نظام إدارة الإجازات والمستندات",
+  "logo": "logo.png",
+  "colors": {
+    "bgDark": "#0f172a",
+    "bgMid": "#1e3a8a",
+    "primary": "#2563eb",
+    "accent": "#dbeafe",
+    "text": "#f8fafc",
+    "textMuted": "#94a3b8",
+    "success": "#16a34a",
+    "warning": "#f59e0b"
+  }
+}
